@@ -1,4 +1,3 @@
-# Create display setup (Monitors)
 In order to have correct perspective mapping from the animals position we have to create a 3d model of the monitor setup. During this process keep in mind to keep the real world scaling of 1 distance unit in unity consistent (mice: 1 unit is 1 decimeter, fly: 1 unit is 1 cm etc.)
 
 1. Start by creating an empty 3d session in Unity.
