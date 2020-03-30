@@ -4,7 +4,7 @@ In order to have correct perspective mapping from the animals position we have t
 
 2. Now we are going to create an object that represents the view point of the animal. Right click on the hierarchy window and select "Create Empty". Right click on the created "GameObject" to rename it to a recognizable name of your choosing (e.g. MyMonitorSetup).
 
-	<img src="./docs/images/MonitorSetup/CreateEmpty.png" width="400">
+	<img src="docs/images/MonitorSetup/CreateEmpty.png" width="400">
 
 3. Check that the position of the GameObject is at 0,0,0 in the Inspector menu. Next, click on the grey cube in the top-left to give the object a visual marker in the scene view.
 
