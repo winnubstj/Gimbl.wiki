@@ -3,9 +3,13 @@ Controllers receive device inputs from treadmills through the MQTT client. Since
 ### Linear Treadmills
 | Topic  				| Variable  	|Type          	| Description                                 	|
 |---------- 			|---------- 	|-------------- |-------------------------------------------- 	|
-| [DeviceName]/Data    	| movement     	|float array    | Linear movement vector in units of the VR environment   	|
+| [DeviceName]/Data    	| movement     	|float value    | Linear movement vector in units of the VR environment   	|
+
+for example: {'movement':1} move forward by one unit.
 
 ### Spherical Treadmills
 | Topic         | Variable    |Type           | Description                                   |
 |----------       |----------   |-------------- |--------------------------------------------   |
 | [DeviceName]/Data     | movement      |JSON string    | pitch and roll: arc length movement in VR world units, yaw: rotation in degrees.      |
+
+for example: {'movement':[1,0,5]} move forward by one unit, rotate 5 degrees.
