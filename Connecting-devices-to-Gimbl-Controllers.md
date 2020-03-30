@@ -4,6 +4,7 @@ Controllers receive device inputs from treadmills through the MQTT client. Since
 | Topic  				| Variable  	|Type          	| Description                                 	|
 |---------- 			|---------- 	|-------------- |-------------------------------------------- 	|
 | [DeviceName]/Data    	| movement     	|float value    | Linear movement vector in units of the VR environment   	|
+| [DeviceName]/Status   | status    	|bool	    	| Turn treadmill messaging of movement data on or off   	|
 
 for example: {'movement':1} move forward by one unit.
 
@@ -11,5 +12,6 @@ for example: {'movement':1} move forward by one unit.
 | Topic         | Variable    |Type           | Description                                   |
 |----------       |----------   |-------------- |--------------------------------------------   |
 | [DeviceName]/Data     | movement      |JSON string    | pitch and roll: arc length movement in VR world units, yaw: rotation in degrees.      |
+| [DeviceName]/Status   | status    	|bool	    	| Turn treadmill messaging of movement data on or off   	|
 
 for example: {'movement':[1,0,5]} move forward by one unit, rotate 5 degrees.
