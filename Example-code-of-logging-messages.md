@@ -1,4 +1,4 @@
-All logging is handled by a single hidden LoggerObject. Custom scripts can log messages by calling this object using FindObjectOfType<LoggerObject>()
+All logging is handled by a single hidden LoggerObject. Custom scripts can log messages by referencing this object using FindObjectOfType<LoggerObject>()
 
 ```C#
 // Start is called before the first frame update
