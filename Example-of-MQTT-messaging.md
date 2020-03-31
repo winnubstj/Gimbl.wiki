@@ -1,4 +1,4 @@
-Subscription to topics are handled by custom 'channel' class. A channel object is instantiated with the expected message format supplied as a generic type parameter. The user can add listener functions to this event.
+Subscribing and publishing to topics are handled by a custom 'channel' class. A channel object is instantiated with the expected message format supplied as a generic type parameter. The user can add listener functions to this event.
 
 ### Example code (examples/scripts/MQTTExample.cs)
 
