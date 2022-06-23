@@ -14,13 +14,15 @@ In order to have correct perspective mapping from the animals position we have t
 
 	<img src="images/MonitorSetup/AddPlane.png" width="400">
 
-5. Select the created quad and for the X Scale value fill in the width of the visible monitor size (no bezel!) in decimeters. Next, fill in the height of the monitor as the Y Scale value. (Note: if your monitor is rotated then fill in the width and height from the perspective of the animal. Make sure your monitors are set to portrait mode in your OS if this is the case). Change the position (and if necessary the rotation) of the quad to match the physical setup (in decimeters). Keep in mind that the position is relative to animal location (0,0,0) and the center of the monitor surface. 
+5. Download the file [MonitorTestMaterial.psd](https://github.com/winnubstj/Gimbl/raw/master/Resources/Materials/MonitorTestPattern.psd) and drag it into the project Asset section in the bottom menu. Then drag this texture onto the monitor object you just created. Select the monitor object and at the bottom of the window set the 'Shader' to 'Unlit'. Confirm that the corners are labeled correctly.
+
+	<img src="images/MonitorSetup/verify.png" width="400">
+
+6. Select the created quad and for the X Scale value fill in the width of the visible monitor size (no bezel!) in decimeters. Next, fill in the height of the monitor as the Y Scale value. (Note: if your monitor is rotated then fill in the width and height from the perspective of the animal. Make sure your monitors are set to portrait mode in your OS if this is the case). Change the position (and if necessary the rotation) of the quad to match the physical setup (in decimeters). Keep in mind that the position is relative to animal location (0,0,0) and the center of the monitor surface. 
 
 	<img src="images/MonitorSetup/CenterMonitor.png" width="400">
 
-6. Locate the file "MonitorTestMaterial.psd" in "GimbalVR-Package\Resources\Materials" and drag it into the project Asset section in the bottom menu. Then drag this texture onto the monitor object you just created. Confirm that the corners are labeled correctly.
 
-	<img src="images/MonitorSetup/verify.png" width="400">
 
 7. Repeat this step untill you have recreated you physical setup. A simple trick here is to right-click on a monitor surface you have already create and select "Duplicate" so you dont have to start from scratch (Dont forget to rename!).
 
