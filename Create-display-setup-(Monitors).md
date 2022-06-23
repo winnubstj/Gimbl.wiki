@@ -14,7 +14,7 @@ In order to have correct perspective mapping from the animals position we have t
 
 	<img src="images/MonitorSetup/AddPlane.png" width="400">
 
-5. Download the file [MonitorTestMaterial.psd](https://github.com/winnubstj/Gimbl/raw/master/Resources/Materials/MonitorTestPattern.psd) and drag it into the project Asset section in the bottom menu. Then drag this texture onto the monitor object you just created. Select the monitor object and at the bottom of the window set the 'Shader' to 'Unlit'. Confirm that the corners are labeled correctly.
+5. Download the file [MonitorTestMaterial.psd](https://github.com/winnubstj/Gimbl/raw/master/Resources/Materials/MonitorTestPattern.psd) and drag it into the project Asset section in the bottom menu. Then drag this texture onto the monitor object you just created. Select the monitor object and at the bottom of the window set the 'Shader' to 'Unlit' (you can use the search function). Confirm that the corners are labeled correctly.
 
 	<img src="images/MonitorSetup/verify.png" width="400">
 
